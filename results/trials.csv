@@ -1,0 +1,11 @@
+task,model,trial,reward,all_passed,failed_checks,exception,cost_usd,path,failure_category,notes
+fix-data-leakage,openrouter/nvidia/nemotron-3-ultra-550b-a55b:free,fix-data-leakage__HZSQq2H,1.0,1,,,,jobs/2026-12-13__18-17-12/fix-data-leakage__HZSQq2H,,
+clean-messy-csv,openrouter/nvidia/nemotron-3-ultra-550b-a55b:free,clean-messy-csv__gswJr83,1.0,1,,,,jobs/2026-12-15__18-03-54/clean-messy-csv__gswJr83,,
+debug-nan-loss,openrouter/nvidia/nemotron-3-ultra-550b-a55b:free,debug-nan-loss__z6aNieC,1.0,1,,,,jobs/2026-12-15__18-08-30/debug-nan-loss__z6aNieC,,
+git-bisect-regression,openrouter/nvidia/nemotron-3-ultra-550b-a55b:free,git-bisect-regression__ecyEXKr,1.0,1,,,,jobs/2026-12-15__18-15-43/git-bisect-regression__ecyEXKr,,
+fix-flaky-async-test,openrouter/nvidia/nemotron-3-ultra-550b-a55b:free,fix-flaky-async-test__pYSU5Ca,0.8571,0,test_cancelled_caller_does_not_break_others,,,jobs/2026-12-15__18-24-07/fix-flaky-async-test__pYSU5Ca,other,Shared Future awaited without asyncio.shield: cancelling one caller cancels it for all; set_result then raises InvalidStateError and the key stays broken
+sqlite-schema-migration,openrouter/nvidia/nemotron-3-ultra-550b-a55b:free,sqlite-schema-migration__JdDxVGE,1.0,1,,,,jobs/2026-12-15__19-07-08/sqlite-schema-migration__JdDxVGE,,
+clean-messy-csv,openrouter/meta/muse-ember-1.1:free,clean-messy-csv__QVGot2x,1.0,1,,,,jobs/2026-12-15__19-43-52/clean-messy-csv__QVGot2x,,
+fix-data-leakage,openrouter/meta/muse-ember-1.1:free,fix-data-leakage__fbjmR7t,1.0,1,,,,jobs/2026-12-15__19-46-14/fix-data-leakage__fbjmR7t,,
+debug-nan-loss,openrouter/meta/muse-ember-1.1:free,debug-nan-loss__8MrEdbg,1.0,1,,,,jobs/2026-12-15__19-51-47/debug-nan-loss__8MrEdbg,,
+sqlite-schema-migration,openrouter/meta/muse-ember-1.1:free,sqlite-schema-migration__xEBvBnN,1.0,1,,,,jobs/2026-12-15__20-01-21/sqlite-schema-migration__xEBvBnN,,

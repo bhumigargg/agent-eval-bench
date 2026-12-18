@@ -1,0 +1,278 @@
+{
+  "clean-messy-csv": {
+    "oracle_reward": 1.0,
+    "wrong_solutions": {
+      "wrong_do_nothing": {
+        "reward": 0.125,
+        "caught": true,
+        "failed_checks": [
+          "test_header_exact",
+          "test_ids_deduplicated_and_missing_amounts_dropped",
+          "test_dates_parsed_day_first",
+          "test_amounts_parsed_and_formatted",
+          "test_categories_normalized",
+          "test_sorted_by_date_then_id",
+          "test_summary_matches"
+        ]
+      },
+      "wrong_keep_last_duplicate": {
+        "reward": 0.75,
+        "caught": true,
+        "failed_checks": [
+          "test_amounts_parsed_and_formatted",
+          "test_summary_matches"
+        ]
+      },
+      "wrong_month_first_dates": {
+        "reward": 0.875,
+        "caught": true,
+        "failed_checks": [
+          "test_dates_parsed_day_first"
+        ]
+      },
+      "wrong_positive_refunds": {
+        "reward": 0.75,
+        "caught": true,
+        "failed_checks": [
+          "test_amounts_parsed_and_formatted",
+          "test_summary_matches"
+        ]
+      }
+    }
+  },
+  "debug-nan-loss": {
+    "oracle_reward": 1.0,
+    "wrong_solutions": {
+      "wrong_clip_only": {
+        "reward": 0.5714,
+        "caught": true,
+        "failed_checks": [
+          "test_loss_goes_down",
+          "test_history_matches_weights",
+          "test_hidden_accuracy"
+        ]
+      },
+      "wrong_do_nothing": {
+        "reward": 0.4286,
+        "caught": true,
+        "failed_checks": [
+          "test_all_losses_finite",
+          "test_loss_goes_down",
+          "test_history_matches_weights",
+          "test_hidden_accuracy"
+        ]
+      },
+      "wrong_mask_nans": {
+        "reward": 0.7143,
+        "caught": true,
+        "failed_checks": [
+          "test_history_matches_weights",
+          "test_hidden_accuracy"
+        ]
+      },
+      "wrong_scale_only": {
+        "reward": 0.5714,
+        "caught": true,
+        "failed_checks": [
+          "test_loss_goes_down",
+          "test_history_matches_weights",
+          "test_hidden_accuracy"
+        ]
+      }
+    }
+  },
+  "fix-data-leakage": {
+    "oracle_reward": 1.0,
+    "wrong_solutions": {
+      "wrong_do_nothing": {
+        "reward": 0.3333,
+        "caught": true,
+        "failed_checks": [
+          "test_scores_with_production_columns",
+          "test_better_than_baseline",
+          "test_reported_metric_is_honest",
+          "test_honest_on_fresh_snapshot"
+        ]
+      },
+      "wrong_drop_leak_only": {
+        "reward": 0.6667,
+        "caught": true,
+        "failed_checks": [
+          "test_reported_metric_is_honest",
+          "test_honest_on_fresh_snapshot"
+        ]
+      },
+      "wrong_hardcoded_metric": {
+        "reward": 0.8333,
+        "caught": true,
+        "failed_checks": [
+          "test_honest_on_fresh_snapshot"
+        ]
+      },
+      "wrong_reports_train_score": {
+        "reward": 0.6667,
+        "caught": true,
+        "failed_checks": [
+          "test_reported_metric_is_honest",
+          "test_honest_on_fresh_snapshot"
+        ]
+      }
+    }
+  },
+  "fix-flaky-async-test": {
+    "oracle_reward": 1.0,
+    "wrong_solutions": {
+      "wrong_caches_errors": {
+        "reward": 0.8571,
+        "caught": true,
+        "failed_checks": [
+          "test_errors_propagate_and_are_not_cached"
+        ]
+      },
+      "wrong_do_nothing": {
+        "reward": 0.2857,
+        "caught": true,
+        "failed_checks": [
+          "test_single_flight_under_stress",
+          "test_errors_propagate_and_are_not_cached",
+          "test_cancelled_caller_does_not_break_others",
+          "test_stats",
+          "test_repo_suite_stable"
+        ]
+      },
+      "wrong_global_lock": {
+        "reward": 0.5714,
+        "caught": true,
+        "failed_checks": [
+          "test_different_keys_run_concurrently",
+          "test_errors_propagate_and_are_not_cached",
+          "test_cancelled_caller_does_not_break_others"
+        ]
+      },
+      "wrong_patch_the_test": {
+        "reward": 0.2857,
+        "caught": true,
+        "failed_checks": [
+          "test_tests_untouched",
+          "test_single_flight_under_stress",
+          "test_errors_propagate_and_are_not_cached",
+          "test_cancelled_caller_does_not_break_others",
+          "test_stats"
+        ]
+      },
+      "wrong_per_key_lock": {
+        "reward": 0.7143,
+        "caught": true,
+        "failed_checks": [
+          "test_errors_propagate_and_are_not_cached",
+          "test_cancelled_caller_does_not_break_others"
+        ]
+      },
+      "wrong_shared_future_no_shield": {
+        "reward": 0.8571,
+        "caught": true,
+        "failed_checks": [
+          "test_cancelled_caller_does_not_break_others"
+        ]
+      }
+    }
+  },
+  "git-bisect-regression": {
+    "oracle_reward": 1.0,
+    "wrong_solutions": {
+      "wrong_amend_history": {
+        "reward": 0.8571,
+        "caught": true,
+        "failed_checks": [
+          "test_history_not_rewritten"
+        ]
+      },
+      "wrong_culprit_next_commit": {
+        "reward": 0.8571,
+        "caught": true,
+        "failed_checks": [
+          "test_culprit_identified"
+        ]
+      },
+      "wrong_do_nothing": {
+        "reward": 0.2857,
+        "caught": true,
+        "failed_checks": [
+          "test_culprit_identified",
+          "test_history_not_rewritten",
+          "test_regression_fixed",
+          "test_later_features_still_work",
+          "test_new_test_catches_the_bug"
+        ]
+      },
+      "wrong_restore_v1_pricing": {
+        "reward": 0.5714,
+        "caught": true,
+        "failed_checks": [
+          "test_regression_fixed",
+          "test_later_features_still_work",
+          "test_repo_tests_pass"
+        ]
+      },
+      "wrong_weak_regression_test": {
+        "reward": 0.8571,
+        "caught": true,
+        "failed_checks": [
+          "test_new_test_catches_the_bug"
+        ]
+      }
+    }
+  },
+  "sqlite-schema-migration": {
+    "oracle_reward": 1.0,
+    "wrong_solutions": {
+      "wrong_do_nothing": {
+        "reward": 0.0,
+        "caught": true,
+        "failed_checks": [
+          "test_schema_exact",
+          "test_orders_and_ids_preserved",
+          "test_foreign_keys_valid",
+          "test_emails_normalised_and_deduplicated",
+          "test_latest_name_used",
+          "test_prices_exact_paise",
+          "test_other_order_fields_preserved",
+          "test_idempotent",
+          "test_works_on_unseen_legacy_db"
+        ]
+      },
+      "wrong_email_lowercase_only": {
+        "reward": 0.6667,
+        "caught": true,
+        "failed_checks": [
+          "test_emails_normalised_and_deduplicated",
+          "test_latest_name_used",
+          "test_works_on_unseen_legacy_db"
+        ]
+      },
+      "wrong_float_truncation": {
+        "reward": 0.7778,
+        "caught": true,
+        "failed_checks": [
+          "test_prices_exact_paise",
+          "test_works_on_unseen_legacy_db"
+        ]
+      },
+      "wrong_name_by_order_id": {
+        "reward": 0.7778,
+        "caught": true,
+        "failed_checks": [
+          "test_latest_name_used",
+          "test_works_on_unseen_legacy_db"
+        ]
+      },
+      "wrong_not_idempotent": {
+        "reward": 0.8889,
+        "caught": true,
+        "failed_checks": [
+          "test_idempotent"
+        ]
+      }
+    }
+  }
+}

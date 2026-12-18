@@ -1,0 +1,34 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "bhumi/git-bisect-regression"
+version = "1.0.0"
+description = "Find the commit that introduced a 1-paisa rounding regression with git bisect and fix it on top of main without reverting the feature it shipped with."
+keywords = ["software-engineering", "git", "bisect", "debugging"]
+[[task.authors]]
+name = "Bhumi Garg"
+
+[metadata]
+difficulty = "hard"
+category = "software-engineering"
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "shared"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 1200.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 900.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

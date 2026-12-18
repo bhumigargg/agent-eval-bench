@@ -1,0 +1,206 @@
+txn_id,date,amount,category,note
+txn-00019,02/06/2024,"Rs. 6,225.70",rent,upi
+TXN-00164,2024-06-20,"₹9,553.00",TRAVEL,
+ TXN-00135 ,02/07/2024,"₹6,737.71",  groceries ,upi
+TXN-00141,29/12/2024,"₹5,976.14",Groceries ,card
+TXN-00022,2024-08-17,7212.69,Groceries,upi
+ TXN-00154 ,2024-01-28,20927.97,groceries,
+TXN-00167,14/03/2024,"₹9,999.79",groceries,
+txn-00146,"Jun 26, 2024",20095.90,Utilities ,auto-debit
+TXN-00186,2024-11-26, ,Utilities ,
+TXN-00097,03/08/2024,"INR 20,681.95",Dining ,card
+TXN-00178,15/12/2024,"Rs. 23,902.82",ELECTRONICS,
+TXN-00147,"Jan 19, 2024",Rs. 403.35,ELECTRONICS,upi
+TXN-00161,17/06/2024,24316.12,  dining ,cash
+TXN-00065,05-Sep-2024,24462.96,  groceries ,upi
+txn-00145,09/08/2024,16810.49,Utilities,
+TXN-00073,29/08/2024,6494.18,Electronics ,
+TXN-00142,23-Mar-2024,6562.14,RENT,card
+TXN-00120,"Dec 2, 2024","Rs. 9,968.00",TRAVEL,auto-debit
+TXN-00121,2024-03-24,"INR 24,746.99",Rent,auto-debit
+TXN-00144,05/06/2024,"INR 13,286",  rent ,
+TXN-00188,"Dec 4, 2024",N/A,Electronics,
+TXN-00068,24-Apr-2024,"(₹13,324.00)",dining,auto-debit
+TXN-00012,2024-10-19,7725,Electronics ,auto-debit
+TXN-00102,02/03/2024,"(Rs. 13,920.76)",  utilities ,
+TXN-00029,05/02/2024,"Rs. 21,002.40",UTILITIES,card
+txn-00163,2024-04-21,"INR 8,927.47",Groceries,upi
+txn-00091,10/08/2024,"INR 24,664",rent,
+TXN-00018,26-Oct-2024,23087.57,utilities,card
+TXN-00025,"Jan 11, 2024","INR 1,958.96",dining,
+TXN-00184,13/07/2024,,TRAVEL,
+TXN-00035,02/10/2024,"₹12,352.45",  rent ,auto-debit
+TXN-00058,05/07/2024,"₹11,864.30",Groceries ,auto-debit
+TXN-00122,23-Mar-2024,"₹17,663.96",dining,upi
+TXN-00010,09/01/2024,"Rs. 21,464.54",  utilities ,auto-debit
+TXN-00056,"Nov 10, 2024","₹9,418.00",ELECTRONICS,auto-debit
+TXN-00158,24/05/2024,"INR 14,977.48",Electronics,upi
+txn-00031,"Dec 25, 2024","Rs. 7,753.99",Dining ,upi
+ TXN-00105 ,2024-01-04,"Rs. 4,798.83",Groceries ,card
+TXN-00082,21/11/2024,"₹8,326.28",  electronics ,auto-debit
+txn-00150,"Jul 11, 2024","INR 12,385.14",TRAVEL,auto-debit
+TXN-00011,"Aug 2, 2024","INR 3,623.49",Groceries,
+TXN-00096,2024-12-05,"INR 14,592",dining,card
+TXN-00030,11-Dec-2024,"₹1,643.70",ELECTRONICS,upi
+ TXN-00132 ,"Jul 26, 2024","₹3,751.00",Dining,auto-debit
+txn-00098,2024-03-07,"Rs. 13,304.99",Dining ,auto-debit
+TXN-00127,21/09/2024,"INR 15,605.70",Dining,cash
+TXN-00125,2024-01-06,"INR 13,860.18",TRAVEL,auto-debit
+TXN-00079,25-Jun-2024,"INR 19,995.10",GROCERIES,auto-debit
+TXN-00020,02/04/2024,14369,  dining ,auto-debit
+TXN-00015,"Dec 2, 2024",14117.92,Dining,upi
+txn-00007,04/03/2024,23687.29,Electronics,cash
+txn-00017,06-Aug-2024,"(Rs. 19,435.17)",  travel ,card
+TXN-00162,"Jun 14, 2024","INR 6,126.27",UTILITIES,
+TXN-00023,01/03/2024,"Rs. 12,808.08",Rent ,card
+TXN-00160,"May 8, 2024",₹110.00,utilities,auto-debit
+ TXN-00088 ,2024-03-20,"Rs. 13,725.00",Rent,upi
+TXN-00041,15-Dec-2024,"Rs. 22,107.14",rent,
+TXN-00060,05/08/2024,"Rs. 2,165.00",groceries,upi
+txn-00075,02/06/2024,"₹5,527.15",  rent ,auto-debit
+TXN-00086,01/12/2024,"INR 3,671.43",  dining ,upi
+TXN-00095,2024-01-12,8857.52,travel,upi
+TXN-00001,"Jun 14, 2024","₹23,697.68",travel,cash
+TXN-00149,20/09/2024,"INR 11,879.52",travel,
+TXN-00143,13-Apr-2024,"INR 23,307.53",ELECTRONICS,
+txn-00170,11/03/2024,(22322.17),Dining,card
+TXN-00036,"May 27, 2024","INR 3,250",  rent ,card
+TXN-00094,2024-06-15,"₹6,498.93",Travel ,cash
+TXN-00008,2024-11-17,"Rs. 14,583.00",groceries,auto-debit
+TXN-00046,08/07/2024,"INR 15,253.11",Utilities,cash
+TXN-00016,15-Apr-2024,"Rs. 12,420.00",dining,upi
+TXN-00116,2024-08-07,1846,Electronics ,auto-debit
+TXN-00157,2024-07-14,"INR 21,766.03",Electronics,upi
+TXN-00148,2024-09-15,"₹13,785.00",Rent ,
+TXN-00083,21-Jul-2024,"INR 11,589.75",ELECTRONICS,upi
+TXN-00139,2024-08-20,INR 308.43,  dining ,upi
+TXN-00107,15-Jan-2024,"₹19,004.63",Groceries ,cash
+TXN-00044,2024-09-05,"Rs. 20,780.00",rent,cash
+TXN-00089,11/01/2024,₹375.79,  electronics ,
+TXN-00048,"Nov 12, 2024","INR 16,381",  electronics ,card
+TXN-00113,13/10/2024,"Rs. 22,321.02",RENT,cash
+TXN-00140,2024-05-10,"₹3,248.00",dining,
+TXN-00172,10-Sep-2024,"₹3,753.00",  electronics ,cash
+ TXN-00166 ,"Jan 3, 2024","₹2,289.48",  groceries ,
+TXN-00093,29/05/2024,"Rs. 12,539.02",Dining ,card
+TXN-00110,09/08/2024,13341.47,travel,auto-debit
+TXN-00074,05/11/2024,23913.75,Travel ,
+TXN-00124,01/07/2024,"₹7,976.00",electronics,cash
+TXN-00045,2024-05-01,"INR 3,659",DINING,cash
+TXN-00106,20/02/2024,"INR 12,702.70",dining,
+TXN-00026,20-Oct-2024,"Rs. 19,731.57",Utilities ,upi
+txn-00123,25/07/2024,"₹8,491.12",rent,cash
+txn-00176,18/10/2024,"Rs. 20,876.00",Groceries ,card
+TXN-00070,07-Apr-2024,"₹18,502.03",  rent ,upi
+TXN-00114,17-Aug-2024,"INR 3,445.62",  groceries ,card
+TXN-00005,02-Jul-2024,"Rs. 6,031.76",  dining ,
+TXN-00014,23/11/2024,4713.02,GROCERIES,cash
+TXN-00137,"Feb 12, 2024",15212.27,rent,upi
+TXN-00185,"Sep 29, 2024",N/A,Electronics ,
+ TXN-00138 ,"Feb 4, 2024","Rs. 6,625.99",  groceries ,cash
+TXN-00152,2024-04-27,8580.00,  electronics ,cash
+TXN-00173,12/11/2024,"Rs. 16,087.62",groceries,cash
+TXN-00171,"Jul 18, 2024","Rs. 19,112.50",Electronics,cash
+ TXN-00024 ,24/06/2024,"Rs. 3,816.00",travel,auto-debit
+TXN-00085,03/01/2024,(14778.49),Travel,card
+ TXN-00087 ,30/08/2024,"INR 16,438.56",Utilities,cash
+TXN-00169,18/11/2024,5835.58,  dining ,card
+txn-00153,21-Nov-2024,"(Rs. 3,510.18)",utilities,auto-debit
+txn-00080,2024-02-07,"Rs. 19,561.00",Rent ,cash
+TXN-00003,2024-02-18,"₹9,154.91",  groceries ,card
+TXN-00133,"Oct 19, 2024","₹12,375.41",Utilities,cash
+TXN-00062,20/12/2024,"Rs. 4,052.74",  groceries ,card
+TXN-00055,01-Oct-2024,1776.48,RENT,
+TXN-00109,"Nov 6, 2024","INR 12,813.79",electronics,
+TXN-00033,16/07/2024,"₹22,178.27",UTILITIES,card
+TXN-00021,"Sep 10, 2024","₹21,880.93",Electronics,auto-debit
+TXN-00126,26/12/2024,INR 471.69,utilities,card
+TXN-00118,25-Nov-2024,16513.21,  rent ,upi
+ TXN-00092 ,"Apr 18, 2024",INR 719,rent,card
+TXN-00052,13/08/2024,"₹4,074.00",utilities,upi
+TXN-00101,29/03/2024,3556.14,dining,card
+TXN-00131,12/12/2024,20478.09,UTILITIES,card
+TXN-00054,17/10/2024,"INR 3,798.60",  groceries ,
+ TXN-00115 ,06/08/2024,"INR 1,832.20",rent,cash
+TXN-00013,02-Apr-2024,"INR 2,594.33",DINING,
+TXN-00174,2024-09-19,15690.76,electronics,cash
+TXN-00128,02-Feb-2024,"INR 2,838",Rent,cash
+TXN-00034,12/01/2024,"(INR 23,517.40)",Utilities,card
+TXN-00081,01-Sep-2024,"₹22,227.49",travel,card
+ TXN-00136 ,2024-11-20,(2232.00),Utilities,card
+TXN-00117,04/06/2024,"Rs. 19,602.72",Rent,cash
+TXN-00032,14/12/2024,"Rs. 20,551.00",  utilities ,upi
+TXN-00047,2024-03-05,"₹17,268.53",dining,card
+TXN-00175,2024-09-03,"₹22,748.99",Dining,auto-debit
+TXN-00059,06/09/2024,"Rs. 24,827.71",  travel ,
+TXN-00108,"Aug 14, 2024","INR 8,153",DINING,card
+TXN-00111,"Sep 16, 2024","Rs. 23,538.70",electronics,cash
+TXN-00063,2024-04-15,"INR 23,775.62",Dining,upi
+TXN-00002,29-Nov-2024,1226.19,dining,cash
+TXN-00104,2024-09-04,"Rs. 19,611.00",GROCERIES,auto-debit
+ TXN-00066 ,2024-12-22,21139.28,  dining ,
+TXN-00037,2024-07-22,"Rs. 9,785.92",Travel,cash
+TXN-00006,05/08/2024,"₹1,496.58",Dining ,upi
+ TXN-00151 ,"Sep 16, 2024","Rs. 7,708.42",Rent ,upi
+TXN-00076,28-Aug-2024,4933.00,  rent ,upi
+TXN-00129,23-Feb-2024,"INR 2,119.85",Utilities ,card
+TXN-00057,09/05/2024,"INR 23,887.59",DINING,auto-debit
+TXN-00182,09/07/2024,N/A,Utilities,
+TXN-00103,15/12/2024,"INR 12,968.35",  dining ,auto-debit
+TXN-00004,16/09/2024,"INR 5,383",GROCERIES,upi
+TXN-00009,2024-10-22,"INR 14,646.82",  groceries ,card
+TXN-00190,23/10/2024,,Rent,
+TXN-00100,2024-10-01,"INR 19,405",  rent ,card
+TXN-00053,03-Nov-2024,"₹1,333.34",Groceries,upi
+TXN-00072,2024-01-15,24740,utilities,cash
+TXN-00156,"Mar 24, 2024",1403,ELECTRONICS,
+ TXN-00028 ,11-Sep-2024,"Rs. 14,505.00",Travel,card
+TXN-00189,27-Mar-2024, ,Travel,
+TXN-00071,12-Apr-2024,"₹12,950.62",  utilities ,
+TXN-00112,24/09/2024,"INR 21,915",Utilities ,auto-debit
+TXN-00077,04/09/2024,"₹15,609.18",Dining,upi
+TXN-00183,"Aug 7, 2024", ,DINING,
+TXN-00038,11/02/2024,"INR 4,175.83",travel,card
+TXN-00039,08-Oct-2024,"Rs. 6,960.42",  rent ,auto-debit
+txn-00099,2024-09-18,Rs. 487.25,Travel ,upi
+TXN-00051,"Apr 7, 2024","(INR 1,702.34)",rent,auto-debit
+TXN-00168,2024-07-20,581,UTILITIES,
+TXN-00043,28/04/2024,"INR 16,469.75",GROCERIES,cash
+TXN-00027,23/06/2024,"Rs. 17,388.48",dining,cash
+TXN-00067,06/07/2024,"Rs. 22,708.30",Utilities,card
+TXN-00049,"Jan 28, 2024","₹11,426.96",electronics,cash
+TXN-00177,"Dec 17, 2024",14609.86,ELECTRONICS,card
+TXN-00187,"Jun 16, 2024",,  rent ,
+TXN-00042,"Mar 18, 2024","Rs. 2,092.96",  rent ,upi
+ TXN-00090 ,09-Feb-2024,"INR 18,742.42",  rent ,card
+TXN-00134,15-Feb-2024,6990.98,Electronics,cash
+TXN-00155,12/11/2024,"₹21,998.76",Travel,cash
+TXN-00084,"Feb 13, 2024","INR 18,125",Rent ,
+ TXN-00064 ,"Jul 4, 2024","Rs. 3,682.00",dining,card
+TXN-00180,06/11/2024,"₹23,988.00",  travel ,auto-debit
+TXN-00040,2024-09-05,"INR 17,665",utilities,auto-debit
+TXN-00159,30/05/2024,"INR 1,150.03",  rent ,cash
+TXN-00181,14-Feb-2024,,electronics,
+TXN-00078,01/01/2024,11997.25,Electronics ,
+ TXN-00069 ,"Jun 17, 2024","Rs. 15,918.32",DINING,card
+TXN-00050,08-Feb-2024,15864.55,GROCERIES,auto-debit
+TXN-00130,05/03/2024,18899.3,TRAVEL,upi
+txn-00061,"Jun 24, 2024","INR 18,513.97",  travel ,
+TXN-00179,2024-04-27,"Rs. 2,145.59",Groceries ,
+TXN-00165,2024-09-11,"₹5,040.48",Dining ,card
+txn-00119,"May 9, 2024","(Rs. 22,073.16)",  travel ,upi
+TXN-00040,2024-09-05,17665,utilities,duplicate import
+TXN-00078,01/01/2024,"INR 12,097.25",  electronics ,duplicate import
+TXN-00099,18/09/2024,INR 487.25,  travel ,duplicate import
+TXN-00015,02/12/2024,"₹14,217.92",Dining ,duplicate import
+TXN-00022,17/08/2024,"INR 7,212.69",  groceries ,duplicate import
+TXN-00145,"Aug 9, 2024","₹16,910.49",  utilities ,duplicate import
+TXN-00084,2024-02-13,"₹18,125.00",Rent,duplicate import
+TXN-00036,27/05/2024,"Rs. 3,350.00",  rent ,duplicate import
+TXN-00136,20-Nov-2024,"(Rs. 2,232.00)",UTILITIES,duplicate import
+TXN-00089,11/01/2024,Rs. 475.79,ELECTRONICS,duplicate import
+TXN-00163,2024-04-21,"INR 8,927.47",Groceries,duplicate import
+TXN-00150,"Jul 11, 2024","Rs. 12,485.14",Travel,duplicate import
+TXN-00004,16/09/2024,"Rs. 5,383.00",  groceries ,duplicate import
+TXN-00169,2024-11-18,"INR 5,935.58",Dining,duplicate import
+TXN-00003,2024-02-18,"₹9,154.91",Groceries ,duplicate import

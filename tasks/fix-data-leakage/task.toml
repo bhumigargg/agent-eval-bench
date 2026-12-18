@@ -1,0 +1,34 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "bhumi/fix-data-leakage"
+version = "1.0.0"
+description = "A churn model reports ~100% validation accuracy because of target leakage and oversampling before the train/validation split. Make the evaluation honest."
+keywords = ["ml-engineering", "data-leakage", "scikit-learn", "evaluation"]
+[[task.authors]]
+name = "Bhumi Garg"
+
+[metadata]
+difficulty = "medium"
+category = "ml-engineering"
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "shared"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 1200.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 900.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

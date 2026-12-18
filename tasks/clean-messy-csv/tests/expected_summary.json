@@ -1,0 +1,15 @@
+{
+  "row_count": 180,
+  "total_by_category": {
+    "dining": 369338.4,
+    "electronics": 331617.93,
+    "groceries": 306777.11,
+    "rent": 384603.61,
+    "travel": 240893.6,
+    "utilities": 299748.3
+  },
+  "date_range": [
+    "2024-01-01",
+    "2024-12-29"
+  ]
+}
